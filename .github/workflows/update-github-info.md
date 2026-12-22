@@ -45,6 +45,7 @@ On each scheduled or manually requested run:
 5. Use `create-pull-request` to propose meaningful changes for Mona to review.
    Summarize the changes and their sources in the pull request. Never write
    directly to the default branch.
+6. Open a pull request for Mona to review.
 
 If there is no meaningful new update, call `noop` with a brief reason. If either
 required file or source cannot be read, use `report_incomplete` and do not
